@@ -1,3 +1,11 @@
+# SummitPlay
+
+SummitPlay is a free PlayStation Remote Play app for Windows, for playing your PS5 or PS4 on your PC over your home network. It is a portable app: unzip it and run `SummitPlay.exe`, with no installer.
+
+SummitPlay is based on [chiaki-ng](https://github.com/streetpea/chiaki-ng) by Street Pea, which is based on Chiaki by Florian Markl. It is licensed under the GNU Affero General Public License v3, like chiaki-ng. SummitPlay is not made, approved or supported by Sony Interactive Entertainment.
+
+---
+
 
 ![chiaki-ng Logo](gui/res/chiaking-logo.svg)
 
